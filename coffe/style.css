@@ -1,4 +1,3 @@
-
 html {
     scroll-behavior: smooth;
     scroll-padding-top: 9rem;
@@ -12,8 +11,6 @@ html {
     --branco: #fff;
     --border: 0.1rem solid rgba(255, 255, 255, 0.3);
     font-size: 10px;
-    /* para testes */
-    --verde: #02ff30;
 }
 
 * {
@@ -94,9 +91,6 @@ section {
 #menu-btn {
     display: none;
 }
-
-
-
 
 /* ========FINAL NAV BAR========= */
 
@@ -213,11 +207,10 @@ line-height: 1.8;
 
 /* ==========MENU=========== */
 
- .box-container{
-  display: grid;
-  /* bom para vários itens e voce quer estilizar de forma automática, principalmente se os itens forem aumentar depois de um tempo*/
-grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr));
-gap: 1.5rem;
+.menu .box-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(30rem, 1fr));
+    gap: 1.5rem;
 }
 
 .menu .box-container .box{
@@ -267,37 +260,88 @@ font-weight: lighter;
 
 /* ==========REVIEW=========== */
 
-.review .box-container .box{
+.review-carousel {
+    position: relative;
+    overflow: hidden;
+}
+
+/* This is the sliding container */
+.review .box-container {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+/* This is the slide itself and the flex container for its content */
+.review .review-slide {
+    flex: 0 0 100%;
+    width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Horizontally center the flex items */
+    text-align: center; /* Center the text within the items */
     border: var(--border);
-    text-align: center;
     padding: 3rem 2rem;
 }
 
-.review .box-container .box p{
+/* Children of the slide */
+.review .review-slide p {
     font-size: 1.5rem;
     color: var(--branco);
     padding: 2rem 0;
     line-height: 1.8;
     font-weight: lighter;
-    
 }
 
-.review .box-container .box .user{
+.review .review-slide .user {
     height: 7rem;
     width: 7rem;
     border-radius: 50%;
 }
 
-.review .box-container .box .stars i{
+.review .review-slide .stars i {
     font-size: 2rem;
     color: var(--main-color);
 }
 
-.review .box-container .box h3{
+.review .review-slide h3 {
     color: var(--branco);
     font-size: 2rem;
     margin: 1rem 0;
 }
+
+/* Carousel Controls */
+.carousel-controls {
+    position: absolute;
+    top: 50%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    transform: translateY(-50%);
+    z-index: 10;
+}
+
+.prev-btn, .next-btn {
+    background-color: var(--main-color);
+    color: var(--branco);
+    border: none;
+    padding: 1rem 1.5rem;
+    cursor: pointer;
+    font-size: 2rem;
+    border-radius: 50%;
+    transition: all 0.3s;
+}
+
+.prev-btn:hover, .next-btn:hover {
+    background-color: var(--branco);
+    color: var(--black);
+}
+
+.carousel-controls .hidden {
+    visibility: hidden;
+    opacity: 0;
+}
+
 
 /* ==========FINAL REVIEW=========== */
 
@@ -400,19 +444,21 @@ font-weight: lighter;
         right: -100%;
         background-color: var(--main-color);
         width: 30rem;
-        height: calc(100vh - 9.5rem);
+        height: 45rem;
+        transition: right 0.5s ease-out;
     }
-       
+
     .navbar.active {
         right: 0;
+        box-shadow: 5px -5px 15px rgba(211, 173, 127, 0.15);
     }
 
     .navbar a {
-        color: var(--black);
+        color: var(--branco);
         display: block;
-        margin: 1.5rem;
-        padding: 0.5rem;
-        font-size: 2rem;
+        margin: 2rem;
+        padding: 1rem;
+        font-size: 2.5rem;
         text-align: center;
 
     }
