@@ -81,7 +81,7 @@ Pires Ferreira - CE                   4850.0
 ```bash
 # 1. Clonar o repositório
 git clone https://github.com/Faelzin38/Projetos.git
-cd projeto-de-uma-tarde
+cd Projetos/python/projeto-de-uma-tarde
 
 # 2. Criar e ativar o ambiente virtual (Windows PowerShell)
 python -m venv venv
