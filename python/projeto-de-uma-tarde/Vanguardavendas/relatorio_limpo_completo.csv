@@ -1,0 +1,7 @@
+﻿id_transacao,id_cliente,data_venda,produto,valor_total,nome_completo,localidade,devolvido
+1001,101,2026-01-10,Notebook Dell,4500.0,Rafael Soares,Pires Ferreira - CE,Não
+1002,102,2026-01-11,Mouse Wireless,120.5,Ana Silva,São Paulo - SP,Sim
+1003,103,2026-01-12,Teclado Mecânico,350.0,Carlos Eduardo Mendes,Pires Ferreira - CE,Não
+1004,101,2026-01-12,Notebook Dell,4500.0,Rafael Soares,Pires Ferreira - CE,Sim
+1005,104,2026-01-13,Monitor 24,0.0,Beatriz Souza,Fortaleza - CE,Não
+1006,106,2026-01-14,Cadeira Gamer,1200.0,Não Identificado,Não Identificado,Não
