@@ -1,0 +1,37 @@
+[
+    {
+        "id_cliente": 101,
+        "nome_completo": "Rafael Soares",
+        "email": "rafael.soares@email.com",
+        "registro": "2025-05-15",
+        "localidade": "Pires Ferreira - CE"
+    },
+    {
+        "id_cliente": 102,
+        "nome_completo": "ana silva",
+        "email": "ANA.SILVA@OUTLOOK.COM",
+        "registro": "16/06/2025",
+        "localidade": "SÃO PAULO - SP"
+    },
+    {
+        "id_cliente": 103,
+        "nome_completo": "CARLOS_EDUARDO_MENDES",
+        "email": "carlos.edu@gmail.com",
+        "registro": "2025-07-01",
+        "localidade": "pires ferreira-ce"
+    },
+    {
+        "id_cliente": 104,
+        "nome_completo": "Beatriz Souza",
+        "email": "beatriz.souza@",
+        "registro": null,
+        "localidade": "Fortaleza-CE"
+    },
+    {
+        "id_cliente": 105,
+        "nome_completo": "Mariana Costa",
+        "email": "mari.costa@email.com",
+        "registro": "2025-08-12",
+        "localidade": "Sao Paulo-SP"
+    }
+]

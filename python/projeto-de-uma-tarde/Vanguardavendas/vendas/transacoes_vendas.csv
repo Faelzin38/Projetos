@@ -1,0 +1,8 @@
+﻿id_transacao,id_cliente,data_venda,produto,valor_total
+1001,101,2026-01-10,Notebook Dell,"R$ 4.500,00"
+1002,102,2026-01-11,Mouse Wireless,"R$ 120,50"
+1003,103,2026/01/12,Teclado Mecânico,"R$ 350,00"
+1004,101,2026-01-12,Notebook Dell,"R$ 4.500,00"
+1005,104,2026-01-13,Monitor 24,Mudar
+1005,104,2026-01-13,Monitor 24,Mudar
+1006,106,2026-01-14,Cadeira Gamer,"R$ 1.200,00"
