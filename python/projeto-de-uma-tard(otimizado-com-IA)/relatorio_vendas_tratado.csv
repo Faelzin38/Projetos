@@ -1,0 +1,7 @@
+﻿id_transacao,id_cliente,data_venda,produto,valor_total,nome_completo,email,email_valido,registro,cidade,estado,localidade,status_cadastro,motivo_devolucao,data_devolucao,status_venda,valor_liquido
+1001,101,2026-01-10,Notebook Dell,"4500,0",Rafael Soares,,False,2025-05-15,Pires Ferreira,CE,Pires Ferreira - CE,Cadastrado,,,Válida,"4500,0"
+1002,102,2026-01-11,Mouse Wireless,"120,5",Ana Silva,,False,2025-06-16,São Paulo,SP,São Paulo - SP,Cadastrado,Defeito no sensor,2026-01-15,Devolvida,"0,0"
+1003,103,2026-01-12,Teclado Mecânico,"350,0",Carlos Eduardo Mendes,,False,2025-01-07,Pires Ferreira,CE,Pires Ferreira - CE,Cadastrado,,,Válida,"350,0"
+1004,101,2026-01-12,Notebook Dell,"4500,0",Rafael Soares,,False,2025-05-15,Pires Ferreira,CE,Pires Ferreira - CE,Cadastrado,Arrependimento,2026-01-16,Devolvida,"0,0"
+1005,104,2026-01-13,Monitor 24,"0,0",Beatriz Souza,,False,,Fortaleza,CE,Fortaleza - CE,Cadastrado,,,Válida,"0,0"
+1006,106,2026-01-14,Cadeira Gamer,"1200,0",Cliente não cadastrado,,False,,Não informado,Não informado,Não informado,Não cadastrado,,,Válida,"1200,0"
