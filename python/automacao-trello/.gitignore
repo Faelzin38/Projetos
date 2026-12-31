@@ -1,0 +1,22 @@
+# Credenciais e variáveis de ambiente
+.env
+*.env
+!.env.example
+
+# Ambiente virtual
+venv/
+.venv/
+
+# Cache do Python
+__pycache__/
+*.pyc
+
+# Imagens de teste/print locais
+*.png
+*.jpg
+*.jpeg
+
+# Arquivos de configuração local do sistema/IDE
+.vscode/
+.DS_Store
+Thumbs.db
